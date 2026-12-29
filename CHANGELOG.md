@@ -6,6 +6,7 @@ All notable changes to this repository will be documented here.
 
 ### Added
 
+- WordPress plugin and Chrome/Edge extension, moved from the private platform repository.
 - Client resilience guide covering timeouts, transport errors, HTTP failures, payload parsing, retry strategy, rate limits, token handling and logging.
 
 ### Changed
