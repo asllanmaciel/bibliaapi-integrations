@@ -1,12 +1,17 @@
-# BIBLIAAPI Examples
+# BIBLIAAPI Integrations
 
-[![Quality](https://github.com/asllanmaciel/bibliaapi-examples/actions/workflows/quality.yml/badge.svg)](https://github.com/asllanmaciel/bibliaapi-examples/actions/workflows/quality.yml)
-[![Release](https://img.shields.io/github/v/release/asllanmaciel/bibliaapi-examples?display_name=tag&sort=semver)](https://github.com/asllanmaciel/bibliaapi-examples/releases)
+[![Quality](https://github.com/asllanmaciel/bibliaapi-integrations/actions/workflows/quality.yml/badge.svg)](https://github.com/asllanmaciel/bibliaapi-integrations/actions/workflows/quality.yml)
+[![Release](https://img.shields.io/github/v/release/asllanmaciel/bibliaapi-integrations?display_name=tag&sort=semver)](https://github.com/asllanmaciel/bibliaapi-integrations/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f766e.svg)](LICENSE)
 
-Exemplos pequenos e seguros para integrar aplicações à [BIBLIAAPI](https://bibliaapi.com.br), uma API bíblica em português com contrato OpenAPI.
+Plugin WordPress, extensão de navegador e exemplos para integrar aplicações à [BIBLIAAPI](https://bibliaapi.com.br), uma API bíblica em português com contrato OpenAPI.
 
-Este repositório contém somente clientes de exemplo. O código da plataforma, autenticação, cobrança e infraestrutura permanece privado.
+Este repositório contém somente integrações e clientes de exemplo. O código da plataforma, autenticação, cobrança e infraestrutura permanece privado.
+
+## Plugin e extensão
+
+- [Plugin WordPress](wordpress/bibliaapi): versículos, capítulos e buscas por shortcode. Baixe o zip em [Releases](https://github.com/asllanmaciel/bibliaapi-integrations/releases). Para gerar: `bash tools/package-wordpress-plugin.sh`.
+- [Extensão Chrome/Edge](browser-extension): nova aba com versículo do dia e busca por referência, em beta.
 
 ## Comece em três passos
 
@@ -74,9 +79,9 @@ Nunca inclua uma chave real em código, commits, screenshots ou issues. Use vari
 
 Exemplos para outras linguagens e frameworks são bem-vindos. Leia o [guia de contribuição](CONTRIBUTING.md) e o [código de conduta](CODE_OF_CONDUCT.md) antes de abrir um pull request.
 
-- [Escolha uma tarefa para primeira contribuição](https://github.com/asllanmaciel/bibliaapi-examples/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22)
-- [Veja todas as tarefas que precisam de ajuda](https://github.com/asllanmaciel/bibliaapi-examples/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22help%20wanted%22)
+- [Escolha uma tarefa para primeira contribuição](https://github.com/asllanmaciel/bibliaapi-integrations/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22)
+- [Veja todas as tarefas que precisam de ajuda](https://github.com/asllanmaciel/bibliaapi-integrations/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22help%20wanted%22)
 
 ## Licença
 
-[MIT](LICENSE). A licença cobre somente os exemplos deste repositório; dados e serviços consumidos seguem os termos da BIBLIAAPI.
+[MIT](LICENSE), exceto o plugin WordPress, que segue a [GPLv2 ou posterior](wordpress/bibliaapi/LICENSE). As licenças cobrem somente o código deste repositório; dados e serviços consumidos seguem os termos da BIBLIAAPI.

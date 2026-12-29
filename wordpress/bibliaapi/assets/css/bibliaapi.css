@@ -1,0 +1,103 @@
+.bibliaapi-widget {
+    --bibliaapi-border: #d8d8d8;
+    --bibliaapi-muted: #555;
+    --bibliaapi-bg: #fff;
+    --bibliaapi-accent: #086c4d;
+    box-sizing: border-box;
+    border: 1px solid var(--bibliaapi-border);
+    border-radius: 8px;
+    margin: 1.25rem 0;
+    padding: 1.25rem;
+    background: var(--bibliaapi-bg);
+    color: #111;
+    font-family: inherit;
+}
+
+.bibliaapi-widget *,
+.bibliaapi-widget *::before,
+.bibliaapi-widget *::after {
+    box-sizing: border-box;
+}
+
+.bibliaapi-widget header {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    border-bottom: 1px solid var(--bibliaapi-border);
+    margin-bottom: 1rem;
+    padding-bottom: .75rem;
+}
+
+.bibliaapi-widget header span,
+.bibliaapi-reference {
+    color: var(--bibliaapi-accent);
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.bibliaapi-widget p {
+    margin: .75rem 0;
+    color: #202020;
+    font-size: 1.04rem;
+    line-height: 1.75;
+}
+
+.bibliaapi-widget sup {
+    color: var(--bibliaapi-accent);
+    font-size: .72rem;
+    font-weight: 800;
+    margin-right: .35rem;
+}
+
+.bibliaapi-widget-search article {
+    border-top: 1px solid var(--bibliaapi-border);
+    padding-top: .9rem;
+}
+
+.bibliaapi-powered {
+    display: block;
+    margin-top: 1rem;
+    color: var(--bibliaapi-muted);
+    font-size: .8rem;
+}
+
+.bibliaapi-powered a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.bibliaapi-error {
+    border-color: #d9b8b8;
+    background: #fff8f8;
+    color: #6d1e1e;
+}
+
+.bibliaapi-support-button {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--bibliaapi-accent);
+    border-radius: 8px;
+    padding: 0 1rem;
+    color: #fff;
+    background: var(--bibliaapi-accent);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.bibliaapi-support-button:hover,
+.bibliaapi-support-button:focus {
+    color: #fff;
+    background: #06543d;
+}
+
+@media (max-width: 640px) {
+    .bibliaapi-widget {
+        padding: 1rem;
+    }
+
+    .bibliaapi-widget header {
+        display: grid;
+    }
+}

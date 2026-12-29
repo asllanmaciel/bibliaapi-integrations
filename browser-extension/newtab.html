@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BIBLIAAPI</title>
+  <link rel="stylesheet" href="src/newtab.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="https://bibliaapi.com.br" target="_blank" rel="noreferrer">
+        <span class="brand-mark">B</span>
+        <span>BIBLIAAPI</span>
+      </a>
+      <nav class="quick-links" aria-label="Atalhos">
+        <a href="https://bibliaapi.com.br/biblia" target="_blank" rel="noreferrer">Bíblia</a>
+        <a href="https://bibliaapi.com.br/conta" target="_blank" rel="noreferrer">Conta</a>
+        <a href="https://bibliaapi.com.br/integrar" target="_blank" rel="noreferrer">Integrar</a>
+        <a href="https://bibliaapi.com.br/wordpress" target="_blank" rel="noreferrer">WordPress</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="daily-title">
+      <p class="eyebrow">Versículo do dia</p>
+      <h1 id="daily-title">Uma palavra para começar</h1>
+      <blockquote id="daily-verse" class="verse-card">
+        <p>Carregando versículo...</p>
+      </blockquote>
+      <div class="actions">
+        <button id="copy-daily" type="button">Copiar</button>
+        <a id="open-daily" href="https://bibliaapi.com.br/biblia" target="_blank" rel="noreferrer">Abrir no leitor</a>
+      </div>
+    </section>
+
+    <section class="lookup" aria-labelledby="lookup-title">
+      <div>
+        <p class="eyebrow">Busca rápida</p>
+        <h2 id="lookup-title">Digite uma referência</h2>
+      </div>
+      <form id="lookup-form" class="lookup-form">
+        <input id="lookup-input" type="search" autocomplete="off" placeholder="jo 3:16, sl 23, romanos 8:28" aria-label="Referência bíblica">
+        <button type="submit">Buscar</button>
+      </form>
+      <div id="lookup-result" class="result-card" hidden></div>
+    </section>
+  </main>
+
+  <script src="src/newtab.js"></script>
+</body>
+</html>
